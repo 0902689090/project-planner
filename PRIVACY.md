@@ -1,4 +1,4 @@
-# Privacy Policy: Project Planner
+# Privacy Policy: Project Manager
 
 _Last updated: December 22, 2026._
 
